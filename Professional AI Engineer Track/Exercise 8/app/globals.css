@@ -1,0 +1,77 @@
+@import "tailwindcss";
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #f5f6f8;
+  color: #202124;
+  font-family: Arial, sans-serif;
+}
+
+main {
+  max-width: 900px;
+  margin: 50px auto;
+  padding: 24px;
+}
+
+h1 {
+  font-size: 32px;
+  margin-bottom: 8px;
+}
+
+main > p {
+  color: #666;
+  margin-bottom: 32px;
+}
+
+section {
+  background: white;
+  padding: 24px;
+  margin-bottom: 20px;
+  border: 1px solid #e5e7eb;
+  border-radius: 10px;
+}
+
+h2 {
+  font-size: 19px;
+  margin: 0 0 18px;
+}
+
+input,
+textarea {
+  padding: 11px;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  margin: 5px;
+  font-size: 14px;
+}
+
+textarea {
+  display: block;
+  width: 100%;
+  min-height: 75px;
+}
+
+button {
+  background: #202124;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  padding: 11px 16px;
+  margin: 5px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #444;
+}
+
+pre {
+  background: #f3f4f6;
+  padding: 16px;
+  border-radius: 6px;
+  overflow-x: auto;
+}
